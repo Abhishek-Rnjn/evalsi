@@ -27,7 +27,7 @@ dependencies = [
     # The harness speaks evalsi's protocol: the same release only. The
     # release workflow sets this with the version.
     "evalsi[server]==0.4.0.dev0",
-    "httpx>=0.27",
+    "httpx>=0.29.0",
 ]
 
 [project.optional-dependencies]
