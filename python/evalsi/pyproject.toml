@@ -8,7 +8,7 @@ authors = [{ name = "Abhishek Ranjan" }]
 keywords = ["agents", "agent-evaluation", "ai-agents", "rag", "rag-evaluation", "evals", "evaluation", "llm", "llm-as-a-judge", "fine-tuning", "rl", "reward", "sandbox", "ci", "mlops", "opentelemetry", "kubernetes"]
 requires-python = ">=3.11"
 dependencies = [
-    "httpx>=0.27",
+    "httpx>=0.29.0",
     "protobuf>=7.35",
     "pyyaml>=6.0",
 ]
